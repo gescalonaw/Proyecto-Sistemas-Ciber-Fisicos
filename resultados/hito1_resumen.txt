@@ -1,4 +1,4 @@
-Fecha de ejecucion: 2026-11-11 18:39:00
+Fecha de ejecucion: 2026-11-30 21:49:05
 Semilla: 1
 Error RMS vs analitica: 0.0099 °C (0.04 % de r)
 Meta OE1: <= 5 % -> CUMPLE
